@@ -6,9 +6,21 @@
 
 **Confirmed simulator slot** — [Date, time and session code] · **IC room** — [When confirmed]
 
-**Case title in W6** — [Name the system and the decision.]
+## Case selection
 
-**Why this case?** [In one or two sentences, describe what the crew sees and what the team must decide.]
+**W6 topic** — [System and aircraft or configuration] · [Real event, date and flight phase]  
+**Source** — [Investigation body, report or occurrence ID, relevant pages and public link]  
+**Decision** — [Which part of the failure sequence could a change address?]
+
+Answer briefly at selection. Keep your initial notes and revisit them when you prepare the final presentation. Acknowledge what is still uncertain.
+
+| Question | W6 first explanation | Final explanation and the source that changed or confirmed it |
+| --- | --- | --- |
+| What does this system do and how does it work? | [ ] | [ ] |
+| Why does the output matter to this aircraft or crew? | [ ] | [ ] |
+| What could happen if the system failed? | [ ] | [ ] |
+
+Use these notes in the existing presentation. No extra report is due.
 
 **Team contact within the group** — [Member A–E]
 
@@ -35,7 +47,7 @@ Assign A to the leader and B to the first peer Reviewer. Keep each letter with t
 | W1 [Group registration](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_REGISTRATION.md) | A → B | A → B | Group size, lab and presentation slots, backups and privacy | [ ] |
 | [Flight Simulator](Flight-Simulator/README.md) | B → C | B → C | Each member's reading, units, cause and limitation | [ ] |
 | [IC Workshop](IC-Workshop/README.md) | C → D | C → D | AM/FM comparison under matched conditions and evidence for W7 | [ ] |
-| [Case Study analysis](case/EVIDENCE.md) | D → E | D → A | Signal path, source and an independent check of a claim | [ ] |
+| [Case Study analysis](case/EVIDENCE.md) | D → E | D → A | Normal signal path, documented causes, uncertainty and a test of the improvement | [ ] |
 | [Final presentation](slides/README.md) | E → A | A → B | Speaking time, sources and exact slide version for Canvas | [ ] |
 
 **Registration** takes place in the course repository. B leaves a peer review. Only Martin can approve and merge under the course procedure. Keep the PR link here after W2 confirmation.
@@ -52,8 +64,8 @@ Every member still records an individual simulator observation and speaks in the
 | --- | --- | --- |
 | Flight Simulator | [Individual observations in the team record](Flight-Simulator/README.md) | [ ] |
 | IC Workshop | [AM/FM comparison and W7 evidence](IC-Workshop/README.md) | [ ] |
-| System diagram | [One-page diagram](case/SYSTEM.md) | [ ] |
-| Sources and design decision | [Evidence table](case/EVIDENCE.md) | [ ] |
+| Architecture and failure point | [One-page diagram](case/SYSTEM.md) | [ ] |
+| Investigation and improvement | [Evidence table](case/EVIDENCE.md) | [ ] |
 | Supporting calculation or figure, if used | [Add a relative link] | [ ] |
 | Presentation | [Speaker plan and slide version](slides/README.md) | [ ] |
 

@@ -5,15 +5,20 @@
 
 Keep one Group ID and one private copy of this workspace for the Flight Simulator, IC Workshop and Case Study. Add your case title in W6.
 
-**Case study question** — Which avionics design would you choose for this flight condition, and what evidence would change your mind?
+### Case study presentation · one system, one documented failure
+
+1. **Explain normal operation.** Choose one avionics system. Explain its purpose and operating principle. Trace an input through its architecture to a display, control response or another system. Show why that output matters in the chosen flight phase.
+2. **Investigate a real failure.** Use a published investigation or documented service event involving that system. Trace what went wrong and why. Separate the investigators’ findings from your interpretation. Compare the existing design with an improvement, explain the trade-off and propose a test that could change your recommendation.
+
+Use the same system and event throughout. A hypothetical example can illustrate a principle. Your failure analysis needs a traceable real event.
 
 | Start here | What your team can edit |
 | --- | --- |
 | [Group information](GROUP_INFO.md) | Group name, members, contributions and links to your work |
 | [Flight Simulator](Flight-Simulator/README.md) | Record each member's instrument observation, explanation and limitation |
 | [IC Workshop](IC-Workshop/README.md) | Compare AM and FM spectra and recovered speech for the W7 discussion |
-| [System diagram](case/SYSTEM.md) | One page showing the signal path, the fault and the evidence |
-| [Engineering analysis](case/EVIDENCE.md) | Compare two options, test a claim and explain the trade-off |
+| [System diagram](case/SYSTEM.md) | One page showing normal operation and where the real event diverged |
+| [Engineering analysis](case/EVIDENCE.md) | Trace causes, compare a change with the baseline and define a verification test |
 | [Presentation](slides/README.md) | Coordinate speakers and record the version submitted on Canvas |
 
 ### Choose a group in W1
@@ -37,12 +42,13 @@ Use the [rotation and PR log](GROUP_INFO.md#author-and-reviewer-rotation) for re
 | --- | --- |
 | Your assigned lab · 90 minutes in FJ005 | **Flight Simulator · 10%**. Two groups share the session. Keep your own team's record in its private copy. |
 | W5 · Wednesday 17 February, 15:30–18:30 | **IC Workshop · 5%**. Attend with your group. The teaching team will confirm the IC room. |
-| W6 · 24 February | Confirm your case question with the same group. |
-| W7 · 3 March | Discuss the AM/FM evidence from W5. Prepare the one-page case diagram with supporting sources. |
-| W10 · 24 March | Check the presentation order and rehearse a technical question. |
+| W6 · 24 February | Confirm the system, real event and primary source. Record the [three opening questions](GROUP_INFO.md#case-selection) in your team notes. |
+| W7 · 3 March | Discuss the W5 AM/FM evidence. Submit the [one-page case diagram](case/SYSTEM.md) with sources. |
+| W8–9 · 10 and 17 March | Review the failure sequence against the investigation. Use the case PR to challenge a causal claim and check the proposed improvement. |
+| W10 · 24 March | Check the presentation order. Rehearse how to defend the change, its cost and the result that would change your mind. |
 | **Tuesday 30 March 2027, 18:00** | **Submit the final slides on Canvas. Present exactly that version.** |
 
 **Case study presentation · 25%**  
-Each group has 30 minutes. Plan 20 minutes of speaking time, 5 minutes for individual questions and 5 minutes for marking and changeover. Every member speaks and explains a decision. Allow 4 minutes each in a team of five or 5 minutes each in a team of four.
+Each group has 30 minutes. Plan 20 minutes of speaking time, 5 minutes for individual questions and 5 minutes for marking and changeover. Return to the W6 questions and show what the evidence changed. Every member speaks and defends a decision. Allow 4 minutes each in a team of five or 5 minutes each in a team of four.
 
 Use the presentation slot confirmed by the teaching team. Keep both lab records in this private group copy. Follow the teaching team's lab submission instructions. Repository activity carries no separate marks, and the templates add no extra submission.

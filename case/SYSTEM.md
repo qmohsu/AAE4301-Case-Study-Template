@@ -1,27 +1,28 @@
-# One-page case diagram
+# One-page case diagram · W7
 
 [Group information](../GROUP_INFO.md) · [Engineering analysis](EVIDENCE.md) · [Presentation](../slides/README.md)
 
 **Group [Gxx] · [Case title] · [Flight phase]**
 
-**Question** — [Which cockpit indication is unexpected, and what could explain it?]
+**Operating principle** — [What input does this system use, how does it turn that input into an output, and who or what relies on it?]
 
-Replace the labels in the diagram or substitute a link to your own figure. Keep the diagram, evidence and caption together on one page for W7.
+**Documented event** — [Aircraft, date, report ID and flight phase]  
+**Architecture** — Label the relevant components and interfaces. Trace normal operation first. Mark the earliest documented deviation and its effect. Move the example fault arrow to the affected element. Label unknowns and avoid inventing readings. Keep the diagram, evidence and caption on one page.
 
 ```mermaid
 flowchart LR
   A["Input or sensor"] -->|Measured value| B["Avionics computer"]
   B -->|Message| C["Display or other system"]
-  C --> D["Observed effect"]
-  F["Proposed fault"] -.-> B
+  C --> D["Crew or aircraft response"]
+  F["Reported deviation"] -.-> B
   E["Independent observation"] -.-> D
 ```
 
-| Point on the diagram | Expected value or state | Observed value or state | Evidence |
+| Point on the diagram | Expected value or state | Event observation | Evidence |
 | --- | --- | --- | --- |
 | [Input] | [Include units] | [Include units] | [S1, page or figure] |
 | [Output] | [ ] | [ ] | [S2, page or figure] |
 
-**Caption** — [Trace the effect from input to indication. Identify one observation that could distinguish this fault from another explanation.]
+**Caption** — [Explain normal operation, where the event diverged and how the effect propagated. Identify an independent observation that would help distinguish possible causes.]
 
-**Sources** — [S1: author, document, revision, page and link] · [S2: author, document, revision, page and link]
+**Sources** — [S1 · System reference, version, page or figure and link] · [S2 · Investigation, report ID, page or section and link]
