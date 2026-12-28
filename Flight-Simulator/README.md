@@ -1,0 +1,27 @@
+# Flight Simulator · 10%
+
+[Team workspace](../README.md) · [Group information](../GROUP_INFO.md) · [IC Workshop](../IC-Workshop/README.md)
+
+**Group [Gxx] · FJ005 · [Session code] · [Date] · [Start–end, HKT]**
+
+Use one record for your own team during the 90-minute session. Check the slot confirmed by the teaching team. Each member records an individual observation under the alias used in [Group information](../GROUP_INFO.md). Omit row E for a four-person team.
+
+## Flight condition
+
+| Initial state | Control input or mode change | What stayed constant? |
+| --- | --- | --- |
+| [Flight phase, starting indications and units] | [What changed and when] | [Conditions held fixed, if known] |
+
+## Individual instrument observations
+
+Choose a cockpit indication. Give the reading or state before and after the change. Explain the likely cause and identify one limitation of the observation.
+
+| Alias | Instrument and observed change | Likely cause | Limitation or alternative explanation | Evidence reference |
+| --- | --- | --- | --- | --- |
+| A | [ ] | [ ] | [ ] | [ ] |
+| B | [ ] | [ ] | [ ] | [ ] |
+| C | [ ] | [ ] | [ ] | [ ] |
+| D | [ ] | [ ] | [ ] | [ ] |
+| E | [ ] | [ ] | [ ] | [ ] |
+
+An evidence reference can be a timestamp, a reading from your notes or a link to an authorised, cropped display image. Include units where applicable. Upload or link material only with permission. Keep faces, identifiers and contact details out of the record.

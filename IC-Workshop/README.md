@@ -1,0 +1,32 @@
+# IC Workshop · Airborne communications · 5%
+
+[Team workspace](../README.md) · [Group information](../GROUP_INFO.md) · [Flight Simulator](../Flight-Simulator/README.md)
+
+**Group [Gxx] · W5 · Wednesday 17 February 2027 · 15:30–18:30 HKT · IC room [when confirmed]**
+
+Use the same group as the simulator and case study. Compare the recovered speech and annotated spectra for the same source under AM and FM as noise increases.
+
+## Test conditions
+
+**Source** — [Approved demonstration clip or signal reference]  
+**Comparison** — [Noise setting or SNR and units, settings held fixed, and any differences between the two runs]
+
+## Spectra and recovered speech
+
+Label the axes and units on each spectrum. Mark the feature you refer to. Use the actual workshop settings in place of the prompts.
+
+| Modulation | Noise setting | Spectrum reference and feature | What could you hear or understand? | Contributor alias |
+| --- | --- | --- | --- | --- |
+| AM | [Baseline] | [ ] | [ ] | [ ] |
+| AM | [More noise] | [ ] | [ ] | [ ] |
+| FM | [Baseline] | [ ] | [ ] | [ ] |
+| FM | [More noise] | [ ] | [ ] | [ ] |
+
+## Bring to the W7 discussion
+
+- **Observation** — [Which part of the message became less clear, and under which settings?]
+- **Evidence** — [Point to the annotated spectra and, if permitted, the matching demonstration clip or timestamp.]
+- **Interpretation** — [What does this comparison support? What might change the conclusion?]
+- **Team contributions** — [Use aliases for the team members who set up the runs, annotated results or checked the comparison.]
+
+Keep evidence in the private group copy. Upload or link only authorised material. For restricted media, cite the workshop reference and timestamp. Leave out identifiable recordings, student IDs and contact details.
