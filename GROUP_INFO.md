@@ -26,6 +26,26 @@ Use the same agreed alias in both lab records and the case study. Keep full regi
 
 For example, a member might compare two sensor indications, link to the relevant figure and explain which observation would rule out the proposed fault. Replace the example with your own reasoning.
 
+## Author and Reviewer rotation
+
+Assign A to the leader and B to the first peer Reviewer. Keep each letter with the same person all semester. Follow the row for the activity taking place, regardless of date. In each pair the **Author** comes first and the **Reviewer** second.
+
+| Activity | Five members | Four members | What the Reviewer checks | PR link |
+| --- | :---: | :---: | --- | --- |
+| W1 [Group registration](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_REGISTRATION.md) | A → B | A → B | Group size, lab and presentation slots, backups and privacy | [ ] |
+| [Flight Simulator](Flight-Simulator/README.md) | B → C | B → C | Each member's reading, units, cause and limitation | [ ] |
+| [IC Workshop](IC-Workshop/README.md) | C → D | C → D | AM/FM comparison under matched conditions and evidence for W7 | [ ] |
+| [Case Study analysis](case/EVIDENCE.md) | D → E | D → A | Signal path, source and an independent check of a claim | [ ] |
+| [Final presentation](slides/README.md) | E → A | A → B | Speaking time, sources and exact slide version for Canvas | [ ] |
+
+**Registration** takes place in the course repository. B leaves a peer review. Only Martin can approve and merge under the course procedure. Keep the PR link here after W2 confirmation.
+
+**Team work** stays in your private `AAE4301-Gxx` copy. The Author gathers contributions, commits the proposed change on a branch and opens a PR. The Reviewer checks the evidence in **Files changed**, leaves a specific comment and checks the Author's response. The Author revises the same branch. The Reviewer merges the team PR after the checks are complete.
+
+For example, “Were AM and FM compared at the same noise setting? Please point to the two spectra.” The Author can link the matched runs or explain the limitation.
+
+Every member still records an individual simulator observation and speaks in the presentation. The rotation adds no marks or separate report. Submit final slides on Canvas by **Tue 30 Mar 2027, 18:00 HKT**.
+
 ## Project links
 
 | Item | Working location | Current version or next decision |

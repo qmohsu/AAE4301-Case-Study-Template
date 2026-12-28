@@ -2,6 +2,8 @@
 
 [Group information](../GROUP_INFO.md) · [System diagram](SYSTEM.md) · [Presentation](../slides/README.md)
 
+[Author and Reviewer](../GROUP_INFO.md#author-and-reviewer-rotation) · D prepares the case PR. E reviews the evidence, or A in a team of four.
+
 ## Decision
 
 Under [flight condition], should [system] use [option A] or [option B]? State the constraint that matters most and where it comes from.

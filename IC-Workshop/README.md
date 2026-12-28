@@ -2,6 +2,8 @@
 
 [Team workspace](../README.md) · [Group information](../GROUP_INFO.md) · [Flight Simulator](../Flight-Simulator/README.md)
 
+[Author and Reviewer](../GROUP_INFO.md#author-and-reviewer-rotation) · C prepares the PR. D checks the noise settings and spectra for W7.
+
 **Group [Gxx] · W5 · Wednesday 17 February 2027 · 15:30–18:30 HKT · IC room [when confirmed]**
 
 Use the same group as the simulator and case study. Compare the recovered speech and annotated spectra for the same source under AM and FM as noise increases.

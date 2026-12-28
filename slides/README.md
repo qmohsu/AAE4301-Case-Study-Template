@@ -2,6 +2,8 @@
 
 [Group information](../GROUP_INFO.md) · [System diagram](../case/SYSTEM.md) · [Engineering analysis](../case/EVIDENCE.md)
 
+[Author and Reviewer](../GROUP_INFO.md#author-and-reviewer-rotation) · E prepares the presentation PR and A reviews it. In a team of four, A prepares it and B reviews it.
+
 **Group [Gxx] · [Case title]**  
 **Confirmed presentation slot** — [Date, time and room supplied by the teaching team]
 

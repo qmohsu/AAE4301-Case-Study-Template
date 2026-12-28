@@ -18,7 +18,11 @@ Keep one Group ID and one private copy of this workspace for the Flight Simulato
 
 ### Choose a group in W1
 
-Check the [course schedule and registration instructions](https://github.com/qmohsu/AAE4301-2026-27) together. The leader comments **once** on the [Issue for the first-choice Group ID](https://github.com/qmohsu/AAE4301-2026-27/issues), with up to two different backups. Keep personal details and the official roster out of the registration thread. Wait for the teaching team to confirm your Group ID in W2.
+Wait for the W1 announcement. Check the [schedule](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_SCHEDULE.md) and follow the [registration guide](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_REGISTRATION.md). The leader (A) forks the **course repository**, creates a branch and opens one pull request (PR) for `groups/Gxx.md` by **Fri 15 Jan 2027, 18:00 HKT**. Use agreed aliases and include up to two backups in the PR. B reviews the change. A replies and revises the same branch. Only Martin (Lead TA) approves and merges registrations. Check the private W2 confirmation.
+
+### Rotate the Author and Reviewer
+
+Use the [rotation and PR log](GROUP_INFO.md#author-and-reviewer-rotation) for registration, both labs, case analysis and presentation preparation. The roles follow the **activity**, even when the simulator comes after IC or the presentation. After registration, open PRs in your group's private copy. Keep course registration and the original template free of assessed work.
 
 ### Set up one private copy per confirmed group in W2
 

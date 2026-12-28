@@ -2,6 +2,8 @@
 
 [Team workspace](../README.md) · [Group information](../GROUP_INFO.md) · [IC Workshop](../IC-Workshop/README.md)
 
+[Author and Reviewer](../GROUP_INFO.md#author-and-reviewer-rotation) · B prepares the PR. C checks one reading and limitation per member.
+
 **Group [Gxx] · FJ005 · [Session code] · [Date] · [Start–end, HKT]**
 
 Use one record for your own team during the 90-minute session. Check the slot confirmed by the teaching team. Each member records an individual observation under the alias used in [Group information](../GROUP_INFO.md). Omit row E for a four-person team.
