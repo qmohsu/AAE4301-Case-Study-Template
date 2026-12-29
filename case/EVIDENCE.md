@@ -4,6 +4,8 @@
 
 [Author and Reviewer](../GROUP_INFO.md#author-and-reviewer-rotation) · The Author opens the case PR. The Reviewer checks the evidence for the failure analysis and proposed improvement.
 
+After the private merge, the Author posts the **merged PR link** in the **failure analysis and improvement** row on your public [group page](https://github.com/qmohsu/AAE4301-2026-27/blob/main/groups/README.md) via a new PR. Keep the files private. [Example and steps](https://github.com/qmohsu/AAE4301-2026-27/blob/main/SUBMISSIONS.md).
+
 ## 1. Explain the real event
 
 Start with the [normal architecture](SYSTEM.md). Identify the aircraft, configuration, date, flight phase and investigation reference. Use a traceable investigation report or primary technical record. Check that it describes the same system version, or explain differences.

@@ -4,6 +4,8 @@
 
 Submit this one-page diagram and sources in `case/` in your private team copy for W7. Follow the case [Author and Reviewer rotation](../GROUP_INFO.md#author-and-reviewer-rotation). The Reviewer merges the checked PR into `main` by the deadline in the Teaching Plan. [Check your submission](../README.md#how-to-submit).
 
+After the private merge, the Author posts the **merged PR link** in the **W7 diagram and sources** row on your public [group page](https://github.com/qmohsu/AAE4301-2026-27/blob/main/groups/README.md) via a new PR. Keep the files private. [Example and steps](https://github.com/qmohsu/AAE4301-2026-27/blob/main/SUBMISSIONS.md).
+
 **Group [Gxx] · [Case title] · [Flight phase]**
 
 **Operating principle** — [What input does this system use, how does it turn that input into an output, and who or what relies on it?]

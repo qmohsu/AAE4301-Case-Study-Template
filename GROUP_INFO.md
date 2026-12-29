@@ -47,6 +47,7 @@ Enter two different full names for each activity. The **Author** opens the PR an
 | W1 [Group registration](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_REGISTRATION.md) | [Full name] | [Full name] | Group size, lab and presentation slots, backups and privacy | [ ] |
 | [Flight Simulator](Flight-Simulator/README.md) | [Full name] | [Full name] | Each member's reading, units, cause and limitation | [ ] |
 | [IC Workshop](IC-Workshop/README.md) | [Full name] | [Full name] | AM/FM comparison under matched conditions and evidence for W7 | [ ] |
+| [W7 diagram](case/SYSTEM.md) | [Full name] | [Full name] | Normal path, reported deviation and sources | [ ] |
 | [Case Study analysis](case/EVIDENCE.md) | [Full name] | [Full name] | Normal signal path, documented causes, uncertainty and a test of the improvement | [ ] |
 | [Final presentation](slides/README.md) | [Full name] | [Full name] | Speaking time, sources and the exact deck in `slides/` | [ ] |
 
@@ -59,6 +60,8 @@ For example, “Were AM and FM compared at the same noise setting? Please point 
 Every member still records an individual simulator observation and speaks in the presentation. Use your own account. The rotation adds no marks or separate report. Follow [How to submit](README.md#how-to-submit). The assigned Reviewer must merge the final slides into the private team’s `main` by **Tue 30 Mar 2027, 18:00 HKT**.
 
 ## Project links
+
+Keep these working notes private. Use your public [group page](https://github.com/qmohsu/AAE4301-2026-27/blob/main/groups/README.md) as the submission index. The leader posts the W2 team URL. Each person posts their own A1 and A2 commit links. For each team item below, the Author posts its merged private PR link in the matching row. See the [link guide](https://github.com/qmohsu/AAE4301-2026-27/blob/main/SUBMISSIONS.md). Supporting calculations stay with the work.
 
 | Item | Working location | Current version or next decision |
 | --- | --- | --- |

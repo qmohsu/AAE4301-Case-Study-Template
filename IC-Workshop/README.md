@@ -6,6 +6,8 @@
 
 **Submit once per team.** Include this record and permitted evidence in `IC-Workshop/` in your private team copy. The assigned Reviewer merges the checked PR into `main` by the lab deadline in the Teaching Plan. [Check your submission](../README.md#how-to-submit).
 
+After the private merge, the Author posts the **merged PR link** in the **IC Workshop** row on your public [group page](https://github.com/qmohsu/AAE4301-2026-27/blob/main/groups/README.md) via a new PR. Keep the files private. [Example and steps](https://github.com/qmohsu/AAE4301-2026-27/blob/main/SUBMISSIONS.md).
+
 **Group [Gxx] · W5 · Wednesday 17 February 2027 · 15:30–18:30 HKT · Assigned room [enter after allocation]**
 
 The Industrial Centre has booked U204A, U204B and U204C. Check your group’s room allocation before the workshop.

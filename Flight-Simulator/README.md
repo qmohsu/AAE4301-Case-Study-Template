@@ -6,6 +6,8 @@
 
 **Submit once per team.** Include this record and permitted evidence in `Flight-Simulator/` in your private team copy. The assigned Reviewer merges the checked PR into `main` by the lab deadline in the Teaching Plan. [Check your submission](../README.md#how-to-submit).
 
+After the private merge, the Author posts the **merged PR link** in the **Flight Simulator** row on your public [group page](https://github.com/qmohsu/AAE4301-2026-27/blob/main/groups/README.md) via a new PR. Keep the files private. [Example and steps](https://github.com/qmohsu/AAE4301-2026-27/blob/main/SUBMISSIONS.md).
+
 **Group [Gxx] · FJ005 · [Session code] · [Date] · [Start–end, HKT]**
 
 Use one record for your own team during the 90-minute session. Check the slot confirmed by the teaching team. Each member signs one observation with their full name as listed in [Group information](../GROUP_INFO.md). Use one row per person. Omit the last row for a four-person team.
