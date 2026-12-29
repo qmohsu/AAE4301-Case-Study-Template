@@ -1,5 +1,7 @@
 # AAE4301 · Avionics Systems
-## Private team workspace | 2026/27 Semester 2
+## Course team template | 2026/27 Semester 2
+
+> The [original template](https://github.com/qmohsu/AAE4301-Case-Study-Template) is **public**. After W2 confirmation, select **Use this template → Create a new repository** and choose **Private**. Check that your copy is private before adding group information or coursework. Use a fork only for the public registration process.
 
 **Group [Gxx] · [Team name]**
 
@@ -31,7 +33,7 @@ Use the [rotation and PR log](GROUP_INFO.md#author-and-reviewer-rotation) for re
 
 ### Set up one private copy per confirmed group in W2
 
-1. Once your group is confirmed and you have access, one member selects **Use this template → Create a new repository**. Name the copy `AAE4301-Gxx` with your assigned group code. Select **Private**.
+1. Once your group is confirmed, one member selects **Use this template → Create a new repository**. Name the copy `AAE4301-Gxx` with your assigned group code. Select **Private**.
 2. Work in the group copy. Give access only to group members and authorised teaching staff. Send the repository link through the course's private channel.
 3. Replace the placeholders above and in [Group information](GROUP_INFO.md). Use the same team aliases on both lab pages. Keep the official roster, student IDs and contact details out of GitHub and out of screenshots.
 4. Use the linked pages as working notes. For each important decision, point to a source, a calculation or a diagram. Link to licensed sources only where permitted. Upload or link lab evidence only with permission. Keep credentials, identifiable recordings and personal information out of the repository.
