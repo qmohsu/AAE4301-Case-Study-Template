@@ -4,6 +4,8 @@
 
 [Author and Reviewer](../GROUP_INFO.md#author-and-reviewer-rotation) · B prepares the PR. C checks one reading and limitation per member.
 
+**Submit once per team.** Include this record and permitted evidence in `Flight-Simulator/` in your private team copy. The assigned Reviewer merges the checked PR into `main` by the lab deadline in the Teaching Plan. [Check your submission](../README.md#how-to-submit).
+
 **Group [Gxx] · FJ005 · [Session code] · [Date] · [Start–end, HKT]**
 
 Use one record for your own team during the 90-minute session. Check the slot confirmed by the teaching team. Each member records an individual observation under the alias used in [Group information](../GROUP_INFO.md). Omit row E for a four-person team.

@@ -13,4 +13,4 @@ Use this form in the private group copy. W1 registration uses the [course reposi
 - [ ] The Author replied and made any corrections on this branch.
 - [ ] The Reviewer checked the revision and confirmed the evidence contains no personal or unauthorised material.
 
-The Reviewer merges this team PR after checking it. Only Martin merges registration PRs in the course repository. The final slide submission is on Canvas.
+The assigned Reviewer merges this PR into the private team’s `main` by the deadline. Check **Merged**, the time and the submitted file. Keep the PR link. For slides, present the version merged by the common cutoff. Only Martin merges registration PRs in the course repository.

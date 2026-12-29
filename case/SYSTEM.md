@@ -2,6 +2,8 @@
 
 [Group information](../GROUP_INFO.md) · [Engineering analysis](EVIDENCE.md) · [Presentation](../slides/README.md)
 
+Submit this one-page diagram and sources in `case/` in your private team copy for W7. Follow the case [Author and Reviewer rotation](../GROUP_INFO.md#author-and-reviewer-rotation). The Reviewer merges the checked PR into `main` by the deadline in the Teaching Plan. [Check your submission](../README.md#how-to-submit).
+
 **Group [Gxx] · [Case title] · [Flight phase]**
 
 **Operating principle** — [What input does this system use, how does it turn that input into an output, and who or what relies on it?]

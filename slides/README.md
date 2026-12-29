@@ -33,11 +33,12 @@ Aim for **20 minutes total**, followed by **5 minutes of individual Q&A**. The l
 
 - [ ] Show the principle and architecture before the event. Separate findings from proposals and label predicted results.
 - [ ] Check the slide references against the [source table](../case/EVIDENCE.md#sources).
-- [ ] Submit the final deck on **Canvas by Tuesday 30 March 2027 at 18:00 HKT**.
-- [ ] Record the submitted file name and version below. Rehearse and present that exact deck.
+- [ ] The Author puts one final deck in `slides/` in the private `AAE4301-Gxx` repository and opens a PR. Record the file name and version below in the same PR.
+- [ ] The Reviewer opens the deck, checks the changes and merges the PR into `main` by **Tuesday 30 March 2027 at 18:00 HKT** for every group.
+- [ ] Check **Merged**, the time and the file in the merged PR. Rehearse and present the exact version submitted.
 
-| File name and version | Submitted on Canvas (HKT) | Checked by (alias) |
+| File name and version | PR number | Checked by (alias) |
 | --- | --- | --- |
 | [ ] | [ ] | [ ] |
 
-A repository link or a draft in this folder does not count as the Canvas submission. Keep submission receipts and personal details outside the repository.
+The last reviewed deck merged by the deadline is the presentation copy. The merged PR records the time and version. An open PR, a draft branch or a link to an editable deck alone is incomplete. If access or review is blocked, contact Martin privately before the deadline.

@@ -19,7 +19,7 @@ Use the same system and event throughout. A hypothetical example can illustrate 
 | [IC Workshop](IC-Workshop/README.md) | Compare AM and FM spectra and recovered speech for the W7 discussion |
 | [System diagram](case/SYSTEM.md) | One page showing normal operation and where the real event diverged |
 | [Engineering analysis](case/EVIDENCE.md) | Trace causes, compare a change with the baseline and define a verification test |
-| [Presentation](slides/README.md) | Coordinate speakers and record the version submitted on Canvas |
+| [Presentation](slides/README.md) | Coordinate speakers and present the version merged in `slides/` by the deadline |
 
 ### Choose a group in W1
 
@@ -36,6 +36,16 @@ Use the [rotation and PR log](GROUP_INFO.md#author-and-reviewer-rotation) for re
 3. Replace the placeholders above and in [Group information](GROUP_INFO.md). Use the same team aliases on both lab pages. Keep the official roster, student IDs and contact details out of GitHub and out of screenshots.
 4. Use the linked pages as working notes. For each important decision, point to a source, a calculation or a diagram. Link to licensed sources only where permitted. Upload or link lab evidence only with permission. Keep credentials, identifiable recordings and personal information out of the repository.
 
+### How to submit
+
+Use the Teaching Plan for confirmed deadlines and assignment instructions. **Submit all coursework on private GitHub.** Canvas holds the plan link and required grades only. Never post grades or individual work in a team repository.
+
+1. **Team work.** Open a pull request (PR) in your private `AAE4301-Gxx` copy. Put each lab record in its own folder, the W7 diagram in `case/` and the final deck in `slides/`. Keep one final deck in that folder.
+2. **Review.** Use your own account. Everyone authors at least one PR and reviews at least one teammate’s PR over the semester. Ask a specific question about the evidence, reply and correct the same branch as needed. Follow the [rotation](GROUP_INFO.md#author-and-reviewer-rotation).
+3. **Confirm submission.** The assigned Reviewer merges the checked PR into `main` by the deadline. Check the **Merged** status, time and file together. The last reviewed version of that item merged by the cutoff counts. An open PR or a file on a branch is incomplete. Keep the merged PR link as your receipt. If access or review is blocked, contact Martin privately before the cutoff.
+
+**Assignments 1 and 2.** Check each brief for individual or team work and the exact time. For individual work, use your own private GitHub repository shared only with authorised teaching staff. Push the final file to `main` and send staff the commit link privately by the deadline. For team work, follow the steps above.
+
 ### What to prepare
 
 | When (Hong Kong time) | Team action |
@@ -46,9 +56,9 @@ Use the [rotation and PR log](GROUP_INFO.md#author-and-reviewer-rotation) for re
 | W7 · 3 March | Discuss the W5 AM/FM evidence. Submit the [one-page case diagram](case/SYSTEM.md) with sources. |
 | W8–9 · 10 and 17 March | Review the failure sequence against the investigation. Use the case PR to challenge a causal claim and check the proposed improvement. |
 | W10 · 24 March | Check the presentation order. Rehearse how to defend the change, its cost and the result that would change your mind. |
-| **Tuesday 30 March 2027, 18:00** | **Submit the final slides on Canvas. Present exactly that version.** |
+| **Tuesday 30 March 2027, 18:00** | **The Reviewer must merge the final deck into `main` in your private team repository by this time. Present that version.** |
 
 **Case study presentation · 25%**  
 Each group has 30 minutes. Plan 20 minutes of speaking time, 5 minutes for individual questions and 5 minutes for marking and changeover. Return to the W6 questions and show what the evidence changed. Every member speaks and defends a decision. Allow 4 minutes each in a team of five or 5 minutes each in a team of four.
 
-Use the presentation slot confirmed by the teaching team. Keep both lab records in this private group copy. Follow the teaching team's lab submission instructions. Repository activity carries no separate marks, and the templates add no extra submission.
+Use the presentation slot confirmed by the teaching team. Keep both lab records in this private group copy. Check the Teaching Plan for lab deadlines. W7 is the IC discussion. Repository activity carries no separate marks, and the templates add no extra submission.

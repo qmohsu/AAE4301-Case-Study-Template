@@ -4,6 +4,8 @@
 
 [Author and Reviewer](../GROUP_INFO.md#author-and-reviewer-rotation) · C prepares the PR. D checks the noise settings and spectra for W7.
 
+**Submit once per team.** Include this record and permitted evidence in `IC-Workshop/` in your private team copy. The assigned Reviewer merges the checked PR into `main` by the lab deadline in the Teaching Plan. [Check your submission](../README.md#how-to-submit).
+
 **Group [Gxx] · W5 · Wednesday 17 February 2027 · 15:30–18:30 HKT · IC room [when confirmed]**
 
 Use the same group as the simulator and case study. Compare the recovered speech and annotated spectra for the same source under AM and FM as noise increases.
