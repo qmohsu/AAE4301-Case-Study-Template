@@ -50,7 +50,7 @@ Enter two different full names for each activity. The **Author** opens the PR an
 | [Case Study analysis](case/EVIDENCE.md) | [Full name] | [Full name] | Normal signal path, documented causes, uncertainty and a test of the improvement | [ ] |
 | [Final presentation](slides/README.md) | [Full name] | [Full name] | Speaking time, sources and the exact deck in `slides/` | [ ] |
 
-**Registration** takes place in the course repository. The leader opens the PR and another member reviews it. Only Martin can approve and merge under the course procedure. Keep the PR link here after W2 confirmation.
+**Registration** takes place in the course repository. The leader opens the PR and another member reviews it. Martin (Lead TA) checks enrolment and capacity. Li-Ta Hsu or Martin can merge the registration PR. Keep the PR link here after W2 confirmation.
 
 **Team work** stays in your private `AAE4301-Gxx` copy. The Author gathers contributions, commits the proposed change on a branch and opens a PR. The Reviewer checks the evidence in **Files changed**, leaves a specific comment and checks the Author's response. The Author revises the same branch. The Reviewer merges the team PR after the checks are complete.
 

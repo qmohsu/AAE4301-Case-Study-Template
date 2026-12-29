@@ -14,4 +14,4 @@ Use this form in the private group copy. W1 registration uses the [course reposi
 - [ ] The Author replied and made any corrections on this branch.
 - [ ] The Reviewer checked the revision and confirmed the evidence omits student IDs, contact details and unauthorised material.
 
-The assigned Reviewer merges this PR into the private team’s `main` by the deadline. Check **Merged**, the time and the submitted file. Keep the PR link. For slides, present the version merged by the common cutoff. Only Martin merges registration PRs in the course repository.
+The assigned Reviewer merges this PR into the private team’s `main` by the deadline. Check **Merged**, the time and the submitted file. Keep the PR link. For slides, present the version merged by the common cutoff. In the public registration repository, Li-Ta Hsu or Martin (Lead TA) merges the registration PR after review.

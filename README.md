@@ -25,7 +25,7 @@ Use the same system and event throughout. A hypothetical example can illustrate 
 
 ### Choose a group in W1
 
-Wait for the W1 announcement. Check the [schedule](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_SCHEDULE.md) and follow the [registration guide](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_REGISTRATION.md). The leader forks the **course repository**, creates a branch and opens one pull request (PR) for `groups/Gxx.md` by **Fri 15 Jan 2027, 18:00 HKT**. With everyone’s agreement, list each member’s full name as on the course roster once in that public file. Contact Martin privately before posting if anyone has concerns. Include up to two backups in the PR. Another member reviews the change. The leader replies and revises the same branch. Only Martin (Lead TA) approves and merges registrations. Check the private W2 confirmation.
+Wait for the W1 announcement. Check the [schedule](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_SCHEDULE.md) and follow the [registration guide](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_REGISTRATION.md). The leader forks the **course repository**, creates a branch and opens one pull request (PR) for `groups/Gxx.md` by **Fri 15 Jan 2027, 18:00 HKT**. With everyone’s agreement, list each member’s full name as on the course roster once in that public file. Contact Martin privately before posting if anyone has concerns. Include up to two backups in the PR. Another member reviews the change. The leader replies and revises the same branch. Li-Ta Hsu or Martin (Lead TA) can merge registration PRs after review. Check the private W2 confirmation.
 
 ### Rotate the Author and Reviewer
 
@@ -46,7 +46,7 @@ Use the Teaching Plan for confirmed deadlines and assignment instructions. **Sub
 2. **Review.** Use your own account. Everyone authors at least one PR and reviews at least one teammate’s PR over the semester. Ask a specific question about the evidence, reply and correct the same branch as needed. Follow the [rotation](GROUP_INFO.md#author-and-reviewer-rotation).
 3. **Confirm submission.** The assigned Reviewer merges the checked PR into `main` by the deadline. Check the **Merged** status, time and file together. The last reviewed version of that item merged by the cutoff counts. An open PR or a file on a branch is incomplete. Keep the merged PR link as your receipt. If access or review is blocked, contact Martin privately before the cutoff.
 
-**Assignments 1 and 2.** Check each brief for individual or team work and the exact time. For individual work, sign the file with your full name and use your own private GitHub repository shared only with authorised teaching staff. Push the final file to `main` and send staff the commit link privately by the deadline. For team work, follow the steps above.
+**Assignments 1 and 2 are individual.** Sign your PDF with your full name. Push it to `main` in your own private GitHub repository shared only with authorised teaching staff. Send staff the commit link privately by the deadline in the brief. No team PR is required.
 
 ### What to prepare
 
