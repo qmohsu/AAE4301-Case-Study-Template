@@ -19,13 +19,13 @@ Revisit the [three W6 questions](../GROUP_INFO.md#case-selection). Point to evid
 
 Each speaker should defend one claim. For five speakers, allow four minutes each. For four speakers, allow five minutes each. In a four-person team, C covers the sequence and causes, D covers the improvement and its test, and A and B retain the system explanation.
 
-| Speaker | Suggested focus | Slide numbers | Minutes | Question to practise |
+| Speaker · full name | Suggested focus | Slide numbers | Minutes | Question to practise |
 | --- | --- | --- | --- | --- |
-| A | Purpose and operating principle | [ ] | [ ] | What does this system do for the crew or aircraft? |
-| B | Architecture and normal data flow | [ ] | [ ] | How does the input reach the user of the output? |
-| C | Real event and failure sequence | [ ] | [ ] | Where did the first documented deviation occur? |
-| D | Causes, contributing factors and limits | [ ] | [ ] | Which finding is confirmed and which is your inference? |
-| E | Improvement, trade-off and verification | [ ] | [ ] | What test result would make you reconsider? |
+| A · [Full name] | Purpose and operating principle | [ ] | [ ] | What does this system do for the crew or aircraft? |
+| B · [Full name] | Architecture and normal data flow | [ ] | [ ] | How does the input reach the user of the output? |
+| C · [Full name] | Real event and failure sequence | [ ] | [ ] | Where did the first documented deviation occur? |
+| D · [Full name] | Causes, contributing factors and limits | [ ] | [ ] | Which finding is confirmed and which is your inference? |
+| E · [Full name] | Improvement, trade-off and verification | [ ] | [ ] | What test result would make you reconsider? |
 
 Aim for **20 minutes total**, followed by **5 minutes of individual Q&A**. The last **5 minutes** are for marking and changeover.
 
@@ -37,7 +37,7 @@ Aim for **20 minutes total**, followed by **5 minutes of individual Q&A**. The l
 - [ ] The Reviewer opens the deck, checks the changes and merges the PR into `main` by **Tuesday 30 March 2027 at 18:00 HKT** for every group.
 - [ ] Check **Merged**, the time and the file in the merged PR. Rehearse and present the exact version submitted.
 
-| File name and version | PR number | Checked by (alias) |
+| File name and version | PR number | Checked by (full name) |
 | --- | --- | --- |
 | [ ] | [ ] | [ ] |
 

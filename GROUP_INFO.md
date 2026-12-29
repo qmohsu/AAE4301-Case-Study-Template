@@ -22,25 +22,25 @@ Answer briefly at selection. Keep your initial notes and revisit them when you p
 
 Use these notes in the existing presentation. No extra report is due.
 
-**Team contact within the group** — [Member A–E]
+**Team contact within the group** — [Full name]
 
 ## Team members
 
-Use the same agreed alias in both lab records and the case study. Keep full registration details in the private course roster. Delete the last row for a four-person team.
+Enter each member’s full name as on the course roster and their GitHub username in this private copy. Use the same full name on both lab records and the case study. Link each person’s work to the relevant observation, file, slide or PR. Keep student IDs and contact details in the staff roster only. For four members, omit row E.
 
-| Member | Team alias | Focus or brief introduction | Contribution and link to evidence | Point to defend in Q&A |
-| --- | --- | --- | --- | --- |
-| A | [ ] | [ ] | [ ] | [ ] |
-| B | [ ] | [ ] | [ ] | [ ] |
-| C | [ ] | [ ] | [ ] | [ ] |
-| D | [ ] | [ ] | [ ] | [ ] |
-| E | [ ] | [ ] | [ ] | [ ] |
+| Rotation | Full name | GitHub username | Focus or brief introduction | Contribution and link to evidence | Point to defend in Q&A |
+| --- | --- | --- | --- | --- | --- |
+| A | [Full name] | [username] | [ ] | [ ] | [ ] |
+| B | [Full name] | [username] | [ ] | [ ] | [ ] |
+| C | [Full name] | [username] | [ ] | [ ] | [ ] |
+| D | [Full name] | [username] | [ ] | [ ] | [ ] |
+| E | [Full name] | [username] | [ ] | [ ] | [ ] |
 
 For example, a member might compare two sensor indications, link to the relevant figure and explain which observation would rule out the proposed fault. Replace the example with your own reasoning.
 
 ## Author and Reviewer rotation
 
-Assign A to the leader and B to the first peer Reviewer. Keep each letter with the same person all semester. Follow the row for the activity taking place, regardless of date. In each pair the **Author** comes first and the **Reviewer** second.
+A–E indicate rotation order only. Assign A to the leader and B to the first peer Reviewer. Keep each letter with the same person all semester. Follow the row for the activity taking place, regardless of date. In each pair the **Author** comes first and the **Reviewer** second.
 
 | Activity | Five members | Four members | What the Reviewer checks | PR link |
 | --- | :---: | :---: | --- | --- |
@@ -71,6 +71,6 @@ Every member still records an individual simulator observation and speaks in the
 
 ## Working decisions
 
-| Date | What changed? | Evidence and reason | Member |
+| Date | What changed? | Evidence and reason | Member’s full name |
 | --- | --- | --- | --- |
 | [YYYY-MM-DD] | [ ] | [ ] | [ ] |

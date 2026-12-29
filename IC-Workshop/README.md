@@ -21,7 +21,7 @@ Use the same group as the simulator and case study. Compare the recovered speech
 
 Label the axes and units on each spectrum. Mark the feature you refer to. Use the actual workshop settings in place of the prompts.
 
-| Modulation | Noise setting | Spectrum reference and feature | What could you hear or understand? | Contributor alias |
+| Modulation | Noise setting | Spectrum reference and feature | What could you hear or understand? | Contributor(s) · full name |
 | --- | --- | --- | --- | --- |
 | AM | [Baseline] | [ ] | [ ] | [ ] |
 | AM | [More noise] | [ ] | [ ] | [ ] |
@@ -33,6 +33,6 @@ Label the axes and units on each spectrum. Mark the feature you refer to. Use th
 - **Observation** — [Which part of the message became less clear, and under which settings?]
 - **Evidence** — [Point to the annotated spectra and, if permitted, the matching demonstration clip or timestamp.]
 - **Interpretation** — [What does this comparison support? What might change the conclusion?]
-- **Team contributions** — [Use aliases for the team members who set up the runs, annotated results or checked the comparison.]
+- **Team contributions** — [Give the full names of those who set up the runs, annotated the results or checked the comparison. State what each person did.]
 
 Keep evidence in the private group copy. Upload or link only authorised material. For restricted media, cite the workshop reference and timestamp. Leave out identifiable recordings, student IDs and contact details.

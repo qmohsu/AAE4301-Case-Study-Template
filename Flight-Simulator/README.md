@@ -8,7 +8,7 @@
 
 **Group [Gxx] · FJ005 · [Session code] · [Date] · [Start–end, HKT]**
 
-Use one record for your own team during the 90-minute session. Check the slot confirmed by the teaching team. Each member records an individual observation under the alias used in [Group information](../GROUP_INFO.md). Omit row E for a four-person team.
+Use one record for your own team during the 90-minute session. Check the slot confirmed by the teaching team. Each member signs one observation with their full name as listed in [Group information](../GROUP_INFO.md). Use one row per person. Omit the last row for a four-person team.
 
 ## Flight condition
 
@@ -20,12 +20,12 @@ Use one record for your own team during the 90-minute session. Check the slot co
 
 Choose a cockpit indication. Give the reading or state before and after the change. Explain the likely cause and identify one limitation of the observation.
 
-| Alias | Instrument and observed change | Likely cause | Limitation or alternative explanation | Evidence reference |
+| Full name | Instrument and observed change | Likely cause | Limitation or alternative explanation | Evidence reference |
 | --- | --- | --- | --- | --- |
-| A | [ ] | [ ] | [ ] | [ ] |
-| B | [ ] | [ ] | [ ] | [ ] |
-| C | [ ] | [ ] | [ ] | [ ] |
-| D | [ ] | [ ] | [ ] | [ ] |
-| E | [ ] | [ ] | [ ] | [ ] |
+| [Full name] | [ ] | [ ] | [ ] | [ ] |
+| [Full name] | [ ] | [ ] | [ ] | [ ] |
+| [Full name] | [ ] | [ ] | [ ] | [ ] |
+| [Full name] | [ ] | [ ] | [ ] | [ ] |
+| [Full name] | [ ] | [ ] | [ ] | [ ] |
 
-An evidence reference can be a timestamp, a reading from your notes or a link to an authorised, cropped display image. Include units where applicable. Upload or link material only with permission. Keep faces, identifiers and contact details out of the record.
+An evidence reference can be a timestamp, a reading from your notes or a link to an authorised, cropped display image. Include units where applicable. Upload or link material only with permission. Keep faces, student IDs and contact details out of the evidence.

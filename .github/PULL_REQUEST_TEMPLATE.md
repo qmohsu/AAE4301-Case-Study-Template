@@ -3,7 +3,8 @@
 Use this form in the private group copy. W1 registration uses the [course repository](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_REGISTRATION.md).
 
 - Activity and Group ID —
-- Author / Reviewer aliases from the rotation —
+- Author / Reviewer (full names from GROUP_INFO.md) —
+- Contributors — give each person’s full name and point to their work, or link to the named rows in the team record.
 - What changed and where can the Reviewer check it?
 - Which reading, figure, source or slide version supports it?
 
@@ -11,6 +12,6 @@ Use this form in the private group copy. W1 registration uses the [course reposi
 
 - [ ] The Reviewer checked the change against the activity in GROUP_INFO.md and left a specific comment.
 - [ ] The Author replied and made any corrections on this branch.
-- [ ] The Reviewer checked the revision and confirmed the evidence contains no personal or unauthorised material.
+- [ ] The Reviewer checked the revision and confirmed the evidence omits student IDs, contact details and unauthorised material.
 
 The assigned Reviewer merges this PR into the private team’s `main` by the deadline. Check **Merged**, the time and the submitted file. Keep the PR link. For slides, present the version merged by the common cutoff. Only Martin merges registration PRs in the course repository.
