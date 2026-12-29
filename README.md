@@ -5,7 +5,7 @@
 
 **Group [Gxx] · [Team name]**
 
-[Find your public group page](https://github.com/qmohsu/AAE4301-2026-27/blob/main/groups/README.md) · [Post a submission link](https://github.com/qmohsu/AAE4301-2026-27/blob/main/SUBMISSIONS.md)
+[**GitHub Group Pages**](https://github.com/qmohsu/AAE4301-2026-27/blob/main/groups/README.md) · [**How to Submit (Google Slides)**](https://docs.google.com/presentation/d/1hij1cGPeFhQFFFmbJKsns1rkVM0XhThsdaKB9WbOcfA/preview)
 
 Keep one Group ID and one private copy of this workspace for the Flight Simulator, IC Workshop and Case Study. Add your case title in W6.
 
