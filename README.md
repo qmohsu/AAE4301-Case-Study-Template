@@ -1,9 +1,11 @@
 # AAE4301 · Avionics Systems
 ## Course team template | 2026/27 Semester 2
 
-> The [original template](https://github.com/qmohsu/AAE4301-Case-Study-Template) is **public**. After W2 confirmation, select **Use this template → Create a new repository** and choose **Private**. Check that your copy is private before adding group information or coursework. Use a fork only for the public registration process.
+> The [original template](https://github.com/qmohsu/AAE4301-Case-Study-Template) is **public**. After W2 confirmation, select **Use this template → Create a new repository** and choose **Private**. Check that your copy is private before adding group information or coursework. Fork only the course repository to register and post links.
 
 **Group [Gxx] · [Team name]**
+
+[Find your public group page](https://github.com/qmohsu/AAE4301-2026-27/blob/main/groups/README.md) · [Post a submission link](https://github.com/qmohsu/AAE4301-2026-27/blob/main/SUBMISSIONS.md)
 
 Keep one Group ID and one private copy of this workspace for the Flight Simulator, IC Workshop and Case Study. Add your case title in W6.
 
@@ -25,28 +27,34 @@ Use the same system and event throughout. A hypothetical example can illustrate 
 
 ### Choose a group in W1
 
-Wait for the W1 announcement. Check the [schedule](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_SCHEDULE.md) and follow the [registration guide](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_REGISTRATION.md). The leader forks the **course repository**, creates a branch and opens one pull request (PR) for `groups/Gxx.md` by **Fri 15 Jan 2027, 18:00 HKT**. With everyone’s agreement, list each member’s full name as on the course roster once in that public file. Contact Li-Ta or Martin privately before posting if anyone has concerns. Include up to two backups in the PR. Another member reviews the change. The leader replies and revises the same branch. Li-Ta Hsu or Martin (Lead TA) can merge registration PRs after review. Check the private W2 confirmation.
+Wait for the W1 announcement. Check the [schedule](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_SCHEDULE.md) and follow the [registration guide](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_REGISTRATION.md). The leader forks the **course repository**, creates a branch, edits the existing `groups/Gxx.md` and opens one registration pull request (PR) by **Fri 15 Jan 2027, 18:00 HKT**. With everyone’s agreement, enter each member’s roster name and GitHub username in the public file. The submission links you add later will also be public. Contact Li-Ta or Martin privately before posting if anyone has concerns. Include up to two backups in the PR. Another member reviews the change. The leader replies and revises the same branch. Li-Ta Hsu or Martin (Lead TA) can merge registration PRs after review. Check the private W2 confirmation.
 
 ### Rotate the Author and Reviewer
 
-In your private [team PR log](GROUP_INFO.md#author-and-reviewer-rotation), enter two different full names for each activity. One person opens the PR and the other reviews it. Take turns across registration, both labs, case analysis and presentation preparation, in whichever order they occur. After registration, open PRs in your group's private copy. Keep course registration and the original template free of assessed work.
+In your private [team PR log](GROUP_INFO.md#author-and-reviewer-rotation), enter two different full names for each activity. One person opens the PR and the other reviews it. Take turns across registration, both labs, case analysis and presentation preparation, in whichever order they occur. Review coursework in your private copy. Use public course PRs for registration and links only. Keep assessed files out of both public repositories.
 
 ### Set up one private copy per confirmed group in W2
 
 1. Once your group is confirmed, one member selects **Use this template → Create a new repository**. Name the copy `AAE4301-Gxx` with your assigned group code. Select **Private**.
-2. Work in the group copy. Invite only your team, Li-Ta Hsu (`qmohsu`) and Martin (`Qian9921`). Send the link privately to either of them. Both staff members handle registration, GitHub support, submission checks, marking and feedback.
+2. Work in the group copy. Invite only your team, Li-Ta Hsu (`qmohsu`) and Martin (`Qian9921`). Check staff access. The leader opens a public PR to add the team repository URL to the W2 row of your [group page](https://github.com/qmohsu/AAE4301-2026-27/blob/main/groups/README.md). Both staff members handle registration, GitHub support, submission checks, marking and feedback.
 3. Replace the placeholders above and in [Group information](GROUP_INFO.md). Match each full name to a GitHub username and link the member’s work. Sign both lab records and the case study with those full names. Keep student IDs, contact details and roster screenshots out of GitHub.
 4. Use the linked pages as working notes. For each important decision, point to a source, a calculation or a diagram. Link to licensed sources only where permitted. Upload or link lab evidence only with permission. Keep credentials, identifiable recordings and unrelated personal details out of the repository.
 
 ### How to submit
 
-Use the Teaching Plan for confirmed deadlines and assignment instructions. **Submit all coursework on private GitHub.** Canvas holds the plan link and required grades only. Never post grades or individual work in a team repository.
+**Work in private. Update your public [group page](https://github.com/qmohsu/AAE4301-2026-27/blob/main/groups/README.md) by PR.** The Teaching Plan sets deadlines. Canvas holds the plan link and grades only. No Microsoft Forms or separate email submission is needed.
 
-1. **Team work.** Open a pull request (PR) in your private `AAE4301-Gxx` copy. Put each lab record in its own folder, the W7 diagram in `case/` and the final deck in `slides/`. Keep one final deck in that folder.
-2. **Review.** Use your own account. Everyone authors at least one PR and reviews at least one teammate’s PR over the semester. Ask a specific question about the evidence, reply and correct the same branch as needed. Follow the [rotation](GROUP_INFO.md#author-and-reviewer-rotation).
-3. **Confirm submission.** The assigned Reviewer merges the checked PR into `main` by the deadline. Check the **Merged** status, time and file together. The last reviewed version of that item merged by the cutoff counts. An open PR or a file on a branch is incomplete. Keep the merged PR link as your receipt. If access or review is blocked, contact Li-Ta or Martin privately before the cutoff.
+| Work | Complete in private | Update in `groups/Gxx.md` |
+| --- | --- | --- |
+| Individual A1 and A2 | Each student pushes a signed PDF to their own private `main`. Only that student, Li-Ta (`qmohsu`) and Martin (`Qian9921`) should have access. | By the deadline, each student opens a public PR with the exact `/commit/<full SHA>` link in their own A1 or A2 cell. No team review is required. |
+| Flight Simulator and IC Workshop | Each group submits its own record in `Flight-Simulator/` or `IC-Workshop/`. | The Author posts the merged private PR URL in the corresponding lab row. |
+| Case Study | Keep the W7 diagram and sources in `case/SYSTEM.md` and the analysis in `case/EVIDENCE.md`. Keep one final deck in `slides/`. | The Author links each merged private PR in the diagram, analysis or slides row. |
 
-**Assignments 1 and 2 are individual.** Sign your PDF with your full name. Push it to `main` in your own private GitHub repository shared only with Li-Ta and Martin. Send either of them the commit link privately by the deadline in the brief. No team PR is required.
+**Private team review** · The Author opens a PR. The Reviewer checks the evidence and asks a specific question. The Author replies and revises the same branch. The Reviewer checks the response and merges into `main` by the deadline. The last reviewed version merged on time counts. Verify the file, **Merged** status and time. An open private PR is incomplete. Everyone takes both roles at least once.
+
+**Public link update** · After the private merge, the Author immediately opens a new PR in the [course repository](https://github.com/qmohsu/AAE4301-2026-27). Change only the matching link on your confirmed page. Use a title such as `Update G01 Slides`. Li-Ta or Martin merges public PRs. Their processing time does not affect your deadline. Keep the public PR link and the private version link.
+
+**Privacy** · Names, usernames, URLs and edit history are public. Follow the [link guide](https://github.com/qmohsu/AAE4301-2026-27/blob/main/SUBMISSIONS.md). Never post coursework, student IDs, contact details, grades, invitation links, signed downloads or tokens. Keep individual files out of the team copy. If access, privacy or review is a problem, contact Li-Ta or Martin privately before posting and before the deadline.
 
 ### What to prepare
 

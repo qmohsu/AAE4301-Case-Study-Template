@@ -36,9 +36,10 @@ Aim for **20 minutes total**, followed by **5 minutes of individual Q&A**. The l
 - [ ] The Author puts one final deck in `slides/` in the private `AAE4301-Gxx` repository and opens a PR. Record the file name and version below in the same PR.
 - [ ] The Reviewer opens the deck, checks the changes and merges the PR into `main` by **Tuesday 30 March 2027 at 18:00 HKT** for every group.
 - [ ] Check **Merged**, the time and the file in the merged PR. Rehearse and present the exact version submitted.
+- [ ] After the private merge, the Author posts the **merged PR link** in the **final slides** row on your public [group page](https://github.com/qmohsu/AAE4301-2026-27/blob/main/groups/README.md) via a new PR. Keep the files private. [Example and steps](https://github.com/qmohsu/AAE4301-2026-27/blob/main/SUBMISSIONS.md). Staff merge time on the public page does not affect the private deadline.
 
 | File name and version | PR number | Checked by (full name) |
 | --- | --- | --- |
 | [ ] | [ ] | [ ] |
 
-The last reviewed deck merged by the deadline is the presentation copy. The merged PR records the time and version. An open PR, a draft branch or a link to an editable deck alone is incomplete. If access or review is blocked, contact Martin privately before the deadline.
+The last reviewed deck merged by the deadline is the presentation copy. The merged PR records the time and version. An open private PR, a draft branch or a link to an editable deck alone is incomplete. If access or review is blocked, contact Li-Ta or Martin privately before the deadline.
