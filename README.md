@@ -50,6 +50,8 @@ Use the Teaching Plan for confirmed deadlines and assignment instructions. **Sub
 
 ### What to prepare
 
+The proposed split of 5% for the IC Workshop and 25% for the Case Study is subject to confirmation. Check the Teaching Plan for the confirmed assessment breakdown.
+
 | When (Hong Kong time) | Team action |
 | --- | --- |
 | Your assigned lab · 90 minutes in FJ005 | **Flight Simulator · 10%**. Two groups share the session. Keep your own team's record in its private copy. |

@@ -1,4 +1,4 @@
-# IC Workshop · Airborne communications · 5%
+# IC Workshop · Airborne communications · 5% (proposed)
 
 [Team workspace](../README.md) · [Group information](../GROUP_INFO.md) · [Flight Simulator](../Flight-Simulator/README.md)
 
