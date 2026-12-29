@@ -2,7 +2,7 @@
 
 [Team workspace](../README.md) · [Group information](../GROUP_INFO.md) · [Flight Simulator](../Flight-Simulator/README.md)
 
-[Author and Reviewer](../GROUP_INFO.md#author-and-reviewer-rotation) · C prepares the PR. D checks the noise settings and spectra for W7.
+[Author and Reviewer](../GROUP_INFO.md#author-and-reviewer-rotation) · The Author opens the team PR. The Reviewer checks the noise settings and spectra for W7.
 
 **Submit once per team.** Include this record and permitted evidence in `IC-Workshop/` in your private team copy. The assigned Reviewer merges the checked PR into `main` by the lab deadline in the Teaching Plan. [Check your submission](../README.md#how-to-submit).
 

@@ -2,7 +2,7 @@
 
 [Group information](../GROUP_INFO.md) · [System diagram](SYSTEM.md) · [Presentation](../slides/README.md)
 
-[Author and Reviewer](../GROUP_INFO.md#author-and-reviewer-rotation) · D prepares the case PR. E reviews the evidence, or A in a team of four.
+[Author and Reviewer](../GROUP_INFO.md#author-and-reviewer-rotation) · The Author opens the case PR. The Reviewer checks the evidence for the failure analysis and proposed improvement.
 
 ## 1. Explain the real event
 

@@ -2,7 +2,7 @@
 
 [Group information](../GROUP_INFO.md) · [System diagram](../case/SYSTEM.md) · [Engineering analysis](../case/EVIDENCE.md)
 
-[Author and Reviewer](../GROUP_INFO.md#author-and-reviewer-rotation) · E prepares the presentation PR and A reviews it. In a team of four, A prepares it and B reviews it.
+[Author and Reviewer](../GROUP_INFO.md#author-and-reviewer-rotation) · The Author opens the presentation PR. The Reviewer checks the speakers, sources and final deck.
 
 **Group [Gxx] · [Case title]**  
 **Confirmed presentation slot** — [Date, time and room supplied by the teaching team]
@@ -17,15 +17,15 @@ Revisit the [three W6 questions](../GROUP_INFO.md#case-selection). Point to evid
 
 ## Rehearsal
 
-Each speaker should defend one claim. For five speakers, allow four minutes each. For four speakers, allow five minutes each. In a four-person team, C covers the sequence and causes, D covers the improvement and its test, and A and B retain the system explanation.
+Each speaker should defend one claim. For five speakers, allow four minutes each. For four speakers, allow five minutes each. Enter each speaker’s full name below. For a team of four, combine the failure sequence and causes into one speaker’s section. Keep the other three sections.
 
 | Speaker · full name | Suggested focus | Slide numbers | Minutes | Question to practise |
 | --- | --- | --- | --- | --- |
-| A · [Full name] | Purpose and operating principle | [ ] | [ ] | What does this system do for the crew or aircraft? |
-| B · [Full name] | Architecture and normal data flow | [ ] | [ ] | How does the input reach the user of the output? |
-| C · [Full name] | Real event and failure sequence | [ ] | [ ] | Where did the first documented deviation occur? |
-| D · [Full name] | Causes, contributing factors and limits | [ ] | [ ] | Which finding is confirmed and which is your inference? |
-| E · [Full name] | Improvement, trade-off and verification | [ ] | [ ] | What test result would make you reconsider? |
+| [Full name] | Purpose and operating principle | [ ] | [ ] | What does this system do for the crew or aircraft? |
+| [Full name] | Architecture and normal data flow | [ ] | [ ] | How does the input reach the user of the output? |
+| [Full name] | Real event and failure sequence | [ ] | [ ] | Where did the first documented deviation occur? |
+| [Full name] | Causes, contributing factors and limits | [ ] | [ ] | Which finding is confirmed and which is your inference? |
+| [Full name] | Improvement, trade-off and verification | [ ] | [ ] | What test result would make you reconsider? |
 
 Aim for **20 minutes total**, followed by **5 minutes of individual Q&A**. The last **5 minutes** are for marking and changeover.
 

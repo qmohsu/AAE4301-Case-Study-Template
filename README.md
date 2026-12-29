@@ -25,11 +25,11 @@ Use the same system and event throughout. A hypothetical example can illustrate 
 
 ### Choose a group in W1
 
-Wait for the W1 announcement. Check the [schedule](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_SCHEDULE.md) and follow the [registration guide](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_REGISTRATION.md). The leader (A) forks the **course repository**, creates a branch and opens one pull request (PR) for `groups/Gxx.md` by **Fri 15 Jan 2027, 18:00 HKT**. With everyone’s agreement, list each member’s full name as on the course roster once in that public file. Contact Martin privately before posting if anyone has concerns. Include up to two backups in the PR. B reviews the change. A replies and revises the same branch. Only Martin (Lead TA) approves and merges registrations. Check the private W2 confirmation.
+Wait for the W1 announcement. Check the [schedule](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_SCHEDULE.md) and follow the [registration guide](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_REGISTRATION.md). The leader forks the **course repository**, creates a branch and opens one pull request (PR) for `groups/Gxx.md` by **Fri 15 Jan 2027, 18:00 HKT**. With everyone’s agreement, list each member’s full name as on the course roster once in that public file. Contact Martin privately before posting if anyone has concerns. Include up to two backups in the PR. Another member reviews the change. The leader replies and revises the same branch. Only Martin (Lead TA) approves and merges registrations. Check the private W2 confirmation.
 
 ### Rotate the Author and Reviewer
 
-Use the [rotation and PR log](GROUP_INFO.md#author-and-reviewer-rotation) for registration, both labs, case analysis and presentation preparation. The roles follow the **activity**, even when the simulator comes after IC or the presentation. After registration, open PRs in your group's private copy. Keep course registration and the original template free of assessed work.
+In your private [team PR log](GROUP_INFO.md#author-and-reviewer-rotation), enter two different full names for each activity. One person opens the PR and the other reviews it. Take turns across registration, both labs, case analysis and presentation preparation, in whichever order they occur. After registration, open PRs in your group's private copy. Keep course registration and the original template free of assessed work.
 
 ### Set up one private copy per confirmed group in W2
 

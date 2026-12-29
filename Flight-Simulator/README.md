@@ -2,7 +2,7 @@
 
 [Team workspace](../README.md) · [Group information](../GROUP_INFO.md) · [IC Workshop](../IC-Workshop/README.md)
 
-[Author and Reviewer](../GROUP_INFO.md#author-and-reviewer-rotation) · B prepares the PR. C checks one reading and limitation per member.
+[Author and Reviewer](../GROUP_INFO.md#author-and-reviewer-rotation) · The Author opens the team PR. The Reviewer checks each member’s reading, units, cause and limitation.
 
 **Submit once per team.** Include this record and permitted evidence in `Flight-Simulator/` in your private team copy. The assigned Reviewer merges the checked PR into `main` by the lab deadline in the Teaching Plan. [Check your submission](../README.md#how-to-submit).
 
