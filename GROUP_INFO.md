@@ -40,12 +40,11 @@ For example, a member might compare two sensor indications, link to the relevant
 
 ## Author and Reviewer rotation
 
-Enter two different full names for each activity. The **Author** opens the PR and the **Reviewer** checks it. Take turns so everyone does each role at least once. For five members, a different pair can review the W2 setup of this private file by PR. There is no extra submission link for that review.
+Decide within your team who takes each role and when. Everyone acts as **Author** and **Reviewer** at least once, on different PRs. Record two different full names per PR. Add rows for work your team chooses to review. This log does not create extra submissions.
 
 | Activity | Author · full name | Reviewer · full name | What the Reviewer checks | PR link |
 | --- | :---: | :---: | --- | --- |
 | W1 [Group registration](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_REGISTRATION.md) | [Full name] | [Full name] | Group size, lab and presentation slots, backups and privacy | [ ] |
-| W2 team setup, if used for rotation | [Full name] | [Full name] | Check names and GitHub accounts in this private `GROUP_INFO.md` file. | [ ] |
 | [Flight Simulator](Flight-Simulator/README.md) | [Full name] | [Full name] | Each member's reading, units, cause and limitation | [ ] |
 | [IC Workshop](IC-Workshop/README.md) | [Full name] | [Full name] | AM/FM comparison under matched conditions and evidence for W7 | [ ] |
 | [Case Study presentation](slides/README.md) | [Full name] | [Full name] | Check the diagram, failure evidence, proposed test, sources and speakers in the final deck. | [ ] |
@@ -56,7 +55,7 @@ Enter two different full names for each activity. The **Author** opens the PR an
 
 For example, “Were AM and FM compared at the same noise setting? Please point to the two spectra.” The Author can link the matched runs or explain the limitation.
 
-Every member still records an individual simulator observation and speaks in the presentation. Use your own account. The rotation adds no marks or separate report. Follow [How to submit](README.md#how-to-submit). The assigned Reviewer must merge the final slides into the private team’s `main` by **Tue 30 Mar 2027, 18:00 HKT**.
+Every member still records an individual simulator observation and speaks in the presentation. Use your own account. The rotation adds no marks or separate report. Follow [How to submit](README.md#how-to-submit). The Reviewer chosen by your team must merge the final slides into the private team’s `main` by **Tue 30 Mar 2027, 18:00 HKT**.
 
 ## Project links
 

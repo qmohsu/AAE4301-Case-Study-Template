@@ -30,7 +30,7 @@ Wait for the W1 announcement. Check the [schedule](https://github.com/qmohsu/AAE
 
 ### Rotate the Author and Reviewer
 
-In your private [team PR log](GROUP_INFO.md#author-and-reviewer-rotation), enter two different full names for each activity. One person opens the PR and the other reviews it. Take turns across registration, team setup, both labs and the Case Study presentation. Review coursework in your private copy. Use public course PRs for registration and links only. Keep assessed files out of both public repositories.
+Your team decides who opens each PR and who reviews it. Each member must be the Author at least once and the Reviewer at least once. Record the two different names in your private [team PR log](GROUP_INFO.md#author-and-reviewer-rotation). Review coursework in your private copy. Use public course PRs for registration and links only. Keep assessed files out of both public repositories.
 
 ### Set up one private copy per confirmed group in W2
 
