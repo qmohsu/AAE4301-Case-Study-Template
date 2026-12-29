@@ -53,7 +53,7 @@ Use the Teaching Plan for confirmed deadlines and assignment instructions. **Sub
 | When (Hong Kong time) | Team action |
 | --- | --- |
 | Your assigned lab · 90 minutes in FJ005 | **Flight Simulator · 10%**. Two groups share the session. Keep your own team's record in its private copy. |
-| W5 · Wednesday 17 February, 15:30–18:30 | **IC Workshop · 5%**. Attend with your group. The teaching team will confirm the IC room. |
+| W5 · Wednesday 17 February, 15:30–18:30 | **IC Workshop · 5%**. Attend with your group in U204A, U204B or U204C. The teaching team will confirm your group’s room. |
 | W6 · 24 February | Confirm the system, real event and primary source. Record the [three opening questions](GROUP_INFO.md#case-selection) in your team notes. |
 | W7 · 3 March | Discuss the W5 AM/FM evidence. Submit the [one-page case diagram](case/SYSTEM.md) with sources. |
 | W8–9 · 10 and 17 March | Review the failure sequence against the investigation. Use the case PR to challenge a causal claim and check the proposed improvement. |
