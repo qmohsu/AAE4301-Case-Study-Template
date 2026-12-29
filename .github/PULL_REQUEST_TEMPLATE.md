@@ -14,6 +14,6 @@ Use this form in the private group copy. W1 registration uses the [course reposi
 - [ ] The Author replied and made any corrections on this branch.
 - [ ] The Reviewer checked the revision and confirmed the evidence omits student IDs, contact details and unauthorised material.
 
-The assigned Reviewer merges this PR into the private team’s `main` by the deadline. Check **Merged**, the time and the submitted file. Keep the PR link. For slides, present the version merged by the common cutoff.
+The assigned Reviewer merges this PR into the private team’s `main` by the deadline. Check **Merged**, the time and the submitted file. Keep the PR link. For the Case Study, submit one deck in `slides/` with the system diagram, real failure analysis, improvement and sources. Present the version merged by the common cutoff.
 
-**After merge** · The Author copies the URL of this merged private PR and updates the matching row on the public [group page](https://github.com/qmohsu/AAE4301-2026-27/blob/main/groups/README.md) via a new PR. Follow the [link guide](https://github.com/qmohsu/AAE4301-2026-27/blob/main/SUBMISSIONS.md). Only Li-Ta or Martin merges that public update. Keep all files and review comments private.
+**After a lab or Case Study merge** · The Author copies the URL of this merged private PR and updates the matching row on the public [group page](https://github.com/qmohsu/AAE4301-2026-27/blob/main/groups/README.md) via a new PR. Follow the [link guide](https://github.com/qmohsu/AAE4301-2026-27/blob/main/SUBMISSIONS.md). Only Li-Ta or Martin merges that public update. Keep all files and review comments private.
