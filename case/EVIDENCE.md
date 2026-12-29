@@ -1,10 +1,8 @@
-# Engineering analysis · real failure and improvement
+# Optional slide preparation · evidence and improvement
 
 [Group information](../GROUP_INFO.md) · [System diagram](SYSTEM.md) · [Presentation](../slides/README.md)
 
-[Author and Reviewer](../GROUP_INFO.md#author-and-reviewer-rotation) · The Author opens the case PR. The Reviewer checks the evidence for the failure analysis and proposed improvement.
-
-After the private merge, the Author posts the **merged PR link** in the **failure analysis and improvement** row on your public [group page](https://github.com/qmohsu/AAE4301-2026-27/blob/main/groups/README.md) via a new PR. Keep the files private. [Example and steps](https://github.com/qmohsu/AAE4301-2026-27/blob/main/SUBMISSIONS.md).
+Use any of these prompts to check the claims and references in your slides. You can leave this file unchanged. Include the analysis and sources in your team’s [final deck](../slides/README.md). No separate report, table or link is due.
 
 ## 1. Explain the real event
 

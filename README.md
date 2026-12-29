@@ -9,21 +9,20 @@
 
 Keep one Group ID and one private copy of this workspace for the Flight Simulator, IC Workshop and Case Study. Add your case title in W6.
 
-### Case study presentation · one system, one documented failure
+### Case Study presentation · one deck per team
 
-1. **Explain normal operation.** Choose one avionics system. Explain its purpose and operating principle. Trace an input through its architecture to a display, control response or another system. Show why that output matters in the chosen flight phase.
-2. **Investigate a real failure.** Use a published investigation or documented service event involving that system. Trace what went wrong and why. Separate the investigators’ findings from your interpretation. Compare the existing design with an improvement, explain the trade-off and propose a test that could change your recommendation.
+Build your [presentation](slides/README.md) around one avionics system and a real event. Start with its purpose and operating principle. Trace an input through the architecture to a display, control response or another system. Explain why that output matters in the chosen flight phase.
 
-Use the same system and event throughout. A hypothetical example can illustrate a principle. Your failure analysis needs a traceable real event.
+Use the same diagram to show where the event diverged from normal operation. Cite a published investigation or documented service event. Distinguish the investigators’ findings from your interpretation. Compare a change with the current design, explain the trade-off and propose a test that could change your recommendation.
+
+The [diagram example](case/SYSTEM.md) and [evidence prompts](case/EVIDENCE.md) are optional planning aids. Only the final slide deck is due. Present it in your assigned slot.
 
 | Start here | What your team can edit |
 | --- | --- |
 | [Group information](GROUP_INFO.md) | Group name, members, contributions and links to your work |
 | [Flight Simulator](Flight-Simulator/README.md) | Record each member's instrument observation, explanation and limitation |
 | [IC Workshop](IC-Workshop/README.md) | Compare AM and FM spectra and recovered speech for the W7 discussion |
-| [System diagram](case/SYSTEM.md) | One page showing normal operation and where the real event diverged |
-| [Engineering analysis](case/EVIDENCE.md) | Trace causes, compare a change with the baseline and define a verification test |
-| [Presentation](slides/README.md) | Coordinate speakers and present the version merged in `slides/` by the deadline |
+| [Case Study presentation](slides/README.md) | One deck per team. Explain how the system works, trace a documented failure, then defend and test an improvement. |
 
 ### Choose a group in W1
 
@@ -31,7 +30,7 @@ Wait for the W1 announcement. Check the [schedule](https://github.com/qmohsu/AAE
 
 ### Rotate the Author and Reviewer
 
-In your private [team PR log](GROUP_INFO.md#author-and-reviewer-rotation), enter two different full names for each activity. One person opens the PR and the other reviews it. Take turns across registration, both labs, case analysis and presentation preparation, in whichever order they occur. Review coursework in your private copy. Use public course PRs for registration and links only. Keep assessed files out of both public repositories.
+In your private [team PR log](GROUP_INFO.md#author-and-reviewer-rotation), enter two different full names for each activity. One person opens the PR and the other reviews it. Take turns across registration, team setup, both labs and the Case Study presentation. Review coursework in your private copy. Use public course PRs for registration and links only. Keep assessed files out of both public repositories.
 
 ### Set up one private copy per confirmed group in W2
 
@@ -48,11 +47,11 @@ In your private [team PR log](GROUP_INFO.md#author-and-reviewer-rotation), enter
 | --- | --- | --- |
 | Individual A1 and A2 | Each student pushes a signed PDF to their own private `main`. Only that student, Li-Ta (`qmohsu`) and Martin (`Qian9921`) should have access. | By the deadline, each student opens a public PR with the exact `/commit/<full SHA>` link in their own A1 or A2 cell. No team review is required. |
 | Flight Simulator and IC Workshop | Each group submits its own record in `Flight-Simulator/` or `IC-Workshop/`. | The Author posts the merged private PR URL in the corresponding lab row. |
-| Case Study | Keep the W7 diagram and sources in `case/SYSTEM.md` and the analysis in `case/EVIDENCE.md`. Keep one final deck in `slides/`. | The Author links each merged private PR in the diagram, analysis or slides row. |
+| [Case Study presentation](slides/README.md) | Submit one final deck per team in `slides/`. Include the architecture, failure analysis, improvement, test and sources in the same deck. | The Author posts one merged private PR link in the Case Study row. |
 
 **Private team review** · The Author opens a PR. The Reviewer checks the evidence and asks a specific question. The Author replies and revises the same branch. The Reviewer checks the response and merges into `main` by the deadline. The last reviewed version merged on time counts. Verify the file, **Merged** status and time. An open private PR is incomplete. Everyone takes both roles at least once.
 
-**Public link update** · After the private merge, the Author immediately opens a new PR in the [course repository](https://github.com/qmohsu/AAE4301-2026-27). Change only the matching link on your confirmed page. Use a title such as `Update G01 Slides`. Li-Ta or Martin merges public PRs. Their processing time does not affect your deadline. Keep the public PR link and the private version link.
+**Public link update** · After a lab or Case Study merge, the Author immediately opens a new PR in the [course repository](https://github.com/qmohsu/AAE4301-2026-27). Change only the matching link on your confirmed page. Use a title such as `Update G01 Case Study`. Li-Ta or Martin merges public PRs. Their processing time does not affect your deadline. Keep the public PR link and the private version link.
 
 **Privacy** · Names, usernames, URLs and edit history are public. Follow the [link guide](https://github.com/qmohsu/AAE4301-2026-27/blob/main/SUBMISSIONS.md). Never post coursework, student IDs, contact details, grades, invitation links, signed downloads or tokens. Keep individual files out of the team copy. If access, privacy or review is a problem, contact Li-Ta or Martin privately before posting and before the deadline.
 
@@ -65,8 +64,8 @@ The proposed split of 5% for the IC Workshop and 25% for the Case Study is subje
 | Your assigned lab · 90 minutes in FJ005 | **Flight Simulator · 10%**. Two groups share the session. Keep your own team's record in its private copy. |
 | W5 · Wednesday 17 February, 15:30–18:30 | **IC Workshop · 5%**. Attend with your group in U204A, U204B or U204C. The teaching team will confirm your group’s room. |
 | W6 · 24 February | Confirm the system, real event and primary source. Record the [three opening questions](GROUP_INFO.md#case-selection) in your team notes. |
-| W7 · 3 March | Discuss the W5 AM/FM evidence. Submit the [one-page case diagram](case/SYSTEM.md) with sources. |
-| W8–9 · 10 and 17 March | Review the failure sequence against the investigation. Use the case PR to challenge a causal claim and check the proposed improvement. |
+| W7 · 3 March | Discuss the W5 AM/FM evidence. Sketch the normal signal path on a slide and cite the first reported deviation. No Case Study submission. |
+| W8–9 · 10 and 17 March | Discuss the draft slides in class. Check the failure sequence against the investigation and challenge the proposed improvement. No Case Study submission. |
 | W10 · 24 March | Check the presentation order. Rehearse how to defend the change, its cost and the result that would change your mind. |
 | **Tuesday 30 March 2027, 18:00** | **The Reviewer must merge the final deck into `main` in your private team repository by this time. Present that version.** |
 
