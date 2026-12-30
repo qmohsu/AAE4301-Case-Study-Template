@@ -4,7 +4,7 @@
 
 ## Group [Gxx] — [Team name]
 
-**Confirmed simulator slot** — [Date, time and session code] · **IC room** — [When confirmed]
+**Confirmed simulator slot** — [Date and start–end time, HKT] · **IC room** — [When confirmed]
 
 ## Case selection
 

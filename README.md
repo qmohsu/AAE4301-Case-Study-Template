@@ -61,7 +61,7 @@ The proposed split of 5% for the IC Workshop and 25% for the Case Study is subje
 
 | When (Hong Kong time) | Team action |
 | --- | --- |
-| Your assigned lab · 90 minutes in FJ005 | **Flight Simulator · 10%**. Two groups share the session. Keep your own team's record in its private copy. |
+| Your assigned lab · 90 minutes in FJ005 | **Flight Simulator · 10%**. Check your [group’s date and time](https://github.com/qmohsu/AAE4301-2026-27/blob/main/GROUP_SCHEDULE.md). Up to two groups may share a session, with a maximum of 10 students. Keep your own team's record in its private copy. |
 | W5 · Wednesday 17 February, 15:30–18:30 | **IC Workshop · 5%**. Attend with your group in U204A, U204B or U204C. The teaching team will confirm your group’s room. |
 | W6 · 24 February | Confirm the system, real event and primary source. Record the [three opening questions](GROUP_INFO.md#case-selection) in your team notes. |
 | W7 · 3 March | Discuss the W5 AM/FM evidence. Sketch the normal signal path on a slide and cite the first reported deviation. No Case Study submission. |
